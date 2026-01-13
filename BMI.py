@@ -4,9 +4,6 @@ import datetime
 import json
 import matplotlib.pyplot as plt
 
-# =========================
-# BMI LOGIC (COMMON)
-# =========================
 
 def calculate_bmi(weight, height):
     return round(weight / (height ** 2), 2)
@@ -20,10 +17,6 @@ def bmi_category(bmi):
         return "Overweight"
     else:
         return "Obese"
-
-# =========================
-# BEGINNER VERSION (CLI)
-# =========================
 
 def bmi_cli():
     print("---- BMI CALCULATOR (CLI) ----")
@@ -43,12 +36,6 @@ def bmi_cli():
     except ValueError:
         print("❌ Invalid input. Please enter valid numbers.")
 
-# Uncomment below line to run CLI version
-# bmi_cli()
-
-# =========================
-# ADVANCED VERSION (GUI)
-# =========================
 
 DATA_FILE = "bmi_data.json"
 
@@ -109,9 +96,6 @@ def calculate_gui():
     except ValueError:
         messagebox.showerror("Invalid Input", "Enter valid weight and height.")
 
-# =========================
-# GUI WINDOW
-# =========================
 
 root = tk.Tk()
 root.title("BMI Calculator")
@@ -149,3 +133,4 @@ tk.Label(
 ).pack(pady=10)
 
 root.mainloop()
+
